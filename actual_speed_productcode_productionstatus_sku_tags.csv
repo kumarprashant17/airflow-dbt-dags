@@ -1,0 +1,13 @@
+machine_type,actual_speed_display_name,actual_speed_field_name,actual_speed_data_type,product_code_display_name,product_code_field_name,product_code_data_type,production_status_display_name,production_status_field_name,production_status_data_type,sku_display_name,sku_field_name,sku_data_type
+mt_bl4,Max Line Speed,stats__Max_PPH__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_bl5,Max Line Speed,stats__Max_PPH__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_bl6,Max Line Speed,stats__Max_PPH__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_bl7,Max Line Speed,stats__Max_PPH__val,float,Product Code,stats__ProductCode__val,string,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_cl1,Line Speed Actual Extrol,stats__CL1_Line_Speed_Actual_Extrol__val,float,Product Code,stats__ProductCode__val,string,Production Status Code,stats__CL1_Production_Status_Code__val,float,,,
+mt_dbl1,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_dbl2,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_dbl3,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_slt1,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_slt5,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_sng1,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
+mt_sng2,Line Speed Actual,stats__Line_Speed_Actual__val,float,Product Code,stats__ProductCode__val,stringarray,Production Status Code,stats__Production_Status_Code__val,float,,,
